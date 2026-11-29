@@ -7,7 +7,7 @@ import { StaggerContainer, StaggerCard } from "@/components/motion/stagger-list"
 export const metadata: Metadata = {
   title: "Aswin Lal M",
   description:
-    "Software developer and co-founder of Soft Served Web. Building innovative solutions with Next.js, React, and modern web technologies.",
+    "System Architect and co-founder of Soft Served Web and Revaik. Building innovative solutions with Next.js, React, and modern web technologies.",
 };
 
 const socials = [
@@ -64,7 +64,7 @@ export default function HomePage() {
 
         <StaggerCard>
           <p className="text-sm text-muted-foreground leading-relaxed">
-            Software developer &amp; co-founder of{" "}
+            System Architect &amp; co-founder of{" "}
             <a
               href="https://www.softservedweb.com"
               target="_blank"
@@ -72,6 +72,15 @@ export default function HomePage() {
               className="text-foreground underline underline-offset-4 hover:text-primary transition-colors"
             >
               Soft Served Web
+            </a>{" "}
+            and{" "}
+            <a
+              href="https://revaik.com"
+              target="_blank"
+              rel="noopener noreferrer"
+              className="text-foreground underline underline-offset-4 hover:text-primary transition-colors"
+            >
+              Revaik
             </a>
             . I build AI-powered apps, web services, and rapid MVPs. Currently
             deep in Next.js, Bun, and React Native.

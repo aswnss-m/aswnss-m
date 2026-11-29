@@ -20,7 +20,7 @@ export const metadata: Metadata = {
     default: "aswnss",
   },
   description:
-    "Software developer and co-founder of Soft Served Web. Building innovative solutions with Next.js, React, and modern web technologies.",
+    "System Architect and co-founder of Soft Served Web and Revaik. Building innovative solutions with Next.js, React, and modern web technologies.",
   authors: [{ name: "Aswin Lal M", url: "https://www.linkedin.com/in/aswnss" }],
   creator: "Aswin Lal M",
   openGraph: {
@@ -30,14 +30,14 @@ export const metadata: Metadata = {
     url: "/",
     title: "aswnss — Aswin Lal M",
     description:
-      "Software developer and co-founder of Soft Served Web. Building innovative solutions with Next.js, React, and modern web technologies.",
+      "System Architect and co-founder of Soft Served Web and Revaik. Building innovative solutions with Next.js, React, and modern web technologies.",
   },
   twitter: {
     card: "summary_large_image",
     creator: "@aswnss",
     title: "aswnss — Aswin Lal M",
     description:
-      "Software developer and co-founder of Soft Served Web. Building innovative solutions with Next.js, React, and modern web technologies.",
+      "System Architect and co-founder of Soft Served Web and Revaik. Building innovative solutions with Next.js, React, and modern web technologies.",
   },
 };
 
